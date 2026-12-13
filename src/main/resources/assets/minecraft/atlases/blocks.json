@@ -1,0 +1,5 @@
+{
+    "sources": [
+        { "type": "minecraft:single", "resource": "kjgrass:tuft_atlas" }
+    ]
+}

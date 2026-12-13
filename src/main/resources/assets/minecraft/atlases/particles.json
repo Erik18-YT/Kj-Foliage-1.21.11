@@ -1,0 +1,10 @@
+{
+    "sources": [
+        { "type": "minecraft:single", "resource": "kjgrass:particle/bit" },
+        { "type": "minecraft:single", "resource": "kjgrass:particle/shred" },
+        { "type": "minecraft:single", "resource": "kjgrass:particle/glow" },
+        { "type": "minecraft:single", "resource": "kjgrass:particle/blade" },
+        { "type": "minecraft:single", "resource": "kjgrass:particle/leaf" },
+        { "type": "minecraft:single", "resource": "kjgrass:particle/tuft" }
+    ]
+}

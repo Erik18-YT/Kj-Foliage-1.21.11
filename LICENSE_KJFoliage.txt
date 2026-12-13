@@ -1,0 +1,18 @@
+KJ Foliage - licence
+
+Copyright (c) 2026 Khaojee05
+
+KJ Foliage is licensed under the GNU Lesser General Public License, version 3 (LGPL-3.0-only).
+This covers everything in this package: the Java source, the shaders, the textures and the other images (including the icon),
+the language files, the metadata, the build scripts and the documents.
+
+KJ Foliage is free software: you can redistribute it and/or modify it under the terms of the GNU Lesser General Public
+License as published by the Free Software Foundation, version 3 of the License.
+
+KJ Foliage is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty
+of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU Lesser General Public License for more details.
+
+The full texts are in LICENSE-LGPL-3.0.txt (COPYING.LESSER in the source package) and LICENSE-GPL-3.0.txt (COPYING),
+which the LGPL incorporates. A copy of the licences is also at <https://www.gnu.org/licenses/>.
+
+This licence covers only the material of the author. It does not cover Minecraft, its assets, or other mods.

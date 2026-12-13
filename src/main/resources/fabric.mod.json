@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "kjgrass",
+  "version": "2.0.0",
+  "name": "KJ Foliage",
+  "description": "Stylized foliage with level-of-detail, ported from my own Unreal Engine 5 asset. Choose a Pixel or a Stylized look.",
+  "authors": ["Khaojee05"],
+  "icon": "assets/kjgrass/icon.png",
+  "license": "LGPL-3.0-only",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.khaojee05.kjgrass.fabric.KJGrassFabric"],
+    "modmenu": ["com.khaojee05.kjgrass.fabric.KJGrassModMenu"]
+  },
+  "mixins": ["kjgrass.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": ">=0.141.0"
+  }
+}
